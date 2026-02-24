@@ -1,0 +1,29 @@
+"""
+Voice-Based Stress Detection — source package
+----------------------------------------------
+Modules
+-------
+features    : load_audio, extract_features, batch_extract
+synthesis   : synthesize_speech, generate_dataset
+models      : prepare_data, train_all, print_results, best_model, feature_importance
+visualize   : plot_waveforms, plot_spectrograms, plot_mfcc_trajectories,
+              plot_mfcc_variance, plot_feature_comparison,
+              plot_confusion_matrices, plot_feature_importance
+"""
+from .features import load_audio, extract_features, batch_extract
+from .synthesis import synthesize_speech, generate_dataset
+from .models import prepare_data, train_all, print_results, best_model, feature_importance
+from .visualize import (
+    plot_waveforms, plot_spectrograms, plot_mfcc_trajectories,
+    plot_mfcc_variance, plot_feature_comparison,
+    plot_confusion_matrices, plot_feature_importance,
+)
+
+__all__ = [
+    "load_audio", "extract_features", "batch_extract",
+    "synthesize_speech", "generate_dataset",
+    "prepare_data", "train_all", "print_results", "best_model", "feature_importance",
+    "plot_waveforms", "plot_spectrograms", "plot_mfcc_trajectories",
+    "plot_mfcc_variance", "plot_feature_comparison",
+    "plot_confusion_matrices", "plot_feature_importance",
+]
